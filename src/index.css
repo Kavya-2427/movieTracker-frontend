@@ -1,0 +1,72 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, #020617, #020617);
+  color: white;
+}
+
+/* ---------- LOGIN ---------- */
+.login-page {
+  display: flex;
+  justify-content: flex-start;   /* like your old UI */
+  padding: 40px;
+}
+
+.login-box {
+  width: 260px;
+}
+
+.login-box h2 {
+  margin-bottom: 10px;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 6px;
+  margin-bottom: 10px;
+}
+
+.login-box button {
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+/* ---------- MOVIES ---------- */
+.movies-page {
+  padding: 30px;
+}
+
+.movies-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.add-movie {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 15px;
+}
+
+.add-movie input,
+.add-movie select {
+  padding: 5px;
+}
+
+.add-movie button {
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+/* OLD-SCHOOL LIST STYLE (like your screenshot) */
+.movie-list {
+  margin-top: 10px;
+}
+
+.movie-card {
+  margin-bottom: 5px;
+}
+
+/* LOGOUT */
+
